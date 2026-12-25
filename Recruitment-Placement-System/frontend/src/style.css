@@ -1,0 +1,84 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#f3f6fb;color:#172033}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:8px;padding:10px 16px;background:#e7ecf5;color:#172033}.primary{background:#2457d6;color:white}.auth{min-height:100vh;display:grid;place-items:center;padding:20px}.panel{background:white;border-radius:14px;padding:24px;box-shadow:0 8px 28px #1a2b4810}.auth .panel{width:min(440px,100%)}h1{margin:0 0 8px}p{line-height:1.5}.auth form,.jobform{display:grid;gap:12px}.auth input,.auth select,.jobform input{width:100%;padding:12px;border:1px solid #d6dce7;border-radius:8px}.tabs{display:flex;gap:8px;margin:18px 0}.tabs .active{background:#dce7ff;color:#1748b5}.message{padding:12px;background:#fff4d6;border-radius:8px;overflow-wrap:anywhere}.layout{max-width:1100px;margin:auto;padding:24px}.layout header{display:flex;justify-content:space-between;align-items:center;background:white;padding:18px 22px;border-radius:12px;margin-bottom:22px}.layout header small{color:#667085}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.cards .panel{box-shadow:0 3px 14px #1a2b480b}.jobform{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.jobform label{display:grid;gap:6px;text-transform:capitalize}.jobform button{align-self:end}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}.stats article{background:#eef3ff;padding:20px;border-radius:10px;display:grid;gap:6px}.stats strong{font-size:28px}.stats span{text-transform:capitalize;color:#566}
+
+.filter-panel {
+    margin-bottom: 20px;
+}
+
+.job-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.job-filters input,
+.job-filters select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6dce7;
+    border-radius: 8px;
+    background: white;
+}
+
+.job-filters button {
+    background: #e7ecf5;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.job-filters button:hover {
+    background: #dce7ff;
+}
+
+.jobform textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6dce7;
+    border-radius: 8px;
+    font: inherit;
+    min-height: 100px;
+}
+
+.filter-panel {
+    margin-bottom: 20px;
+}
+
+.job-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.job-filters input,
+.job-filters select,
+.jobform textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6dce7;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.jobform textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.panel button {
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .layout {
+        padding: 12px;
+    }
+
+    .layout header {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .tabs {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,72 @@
+{
+  "info": {
+    "name": "Placement Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8080/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fullName\":\"Student One\",\"email\":\"student@example.com\",\"password\":\"test123\",\"role\":\"STUDENT\"}"
+        }
+      }
+    },
+    {
+      "name": "Register Recruiter",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8080/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fullName\":\"Recruiter One\",\"email\":\"recruiter@example.com\",\"password\":\"test123\",\"role\":\"RECRUITER\"}"
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8080/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"student@example.com\",\"password\":\"test123\"}"
+        }
+      }
+    },
+    {
+      "name": "List Jobs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "http://localhost:8080/api/jobs"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.idea/
+*.iml
+target/
+*.class
+node_modules/
+dist/
+.env
+.env.*
+uploads/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

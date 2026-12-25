@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS placement_db;
+USE placement_db;
+
+CREATE TABLE IF NOT EXISTS roles (
+  role_id INT PRIMARY KEY AUTO_INCREMENT,
+  role_name VARCHAR(30) NOT NULL UNIQUE
+);
+
+INSERT IGNORE INTO roles(role_name) VALUES ('STUDENT'), ('RECRUITER'), ('ADMIN');
