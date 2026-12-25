@@ -202,3 +202,16 @@ Import this collection into Postman to test the backend APIs.
 ---
 
 *This project is a learning and resume portfolio MVP. Additional security hardening, testing, and deployment configuration are required before production use.*
+## 📸 Application Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Recruiter Dashboard
+![Recruiter Dashboard](screenshots/recruiter-dashboard.png)
+
+### Student Profile
+![Student Profile](screenshots/student-profile.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
